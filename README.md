@@ -1,13 +1,6 @@
 <div align="center">
 
-```text
- ██████╗██╗  ██╗███████╗███╗   ███╗██████╗ ███████╗███╗   ██╗ ██████╗██╗  ██╗    ██████╗ ██████╗
-██╔════╝██║  ██║██╔════╝████╗ ████║██╔══██╗██╔════╝████╗  ██║██╔════╝██║  ██║    ╚════██╗██╔══██╗
-██║     ███████║█████╗  ██╔████╔██║██████╔╝█████╗  ██╔██╗ ██║██║     ███████║     █████╔╝██╔══██║
-██║     ██╔══██║██╔══╝  ██║╚██╔╝██║██╔══██╗██╔══╝  ██║╚██╗██║██║     ██╔══██║     ╚═══██╗██║  ██║
-╚██████╗██║  ██║███████╗██║ ╚═╝ ██║██████╔╝███████╗██║ ╚████║╚██████╗██║  ██║    ██████╔╝██████╔╝
- ╚═════╝╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝╚═════╝ ╚══════╝╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝    ╚═════╝ ╚═════╝
-```
+<img src="docs/screenshots/banner.jpg" alt="ChemBench 3D — 3D Virtual Lab & Molecular X-Ray Engine" width="100%" />
 
 ### Interactive 3D Virtual Chemistry Laboratory & First-Principles Molecular X-Ray Engine
 
@@ -19,6 +12,16 @@
 *Tactile pick-up-and-pour 3D glassware, real-time thermal kinetics, spectroscopic flame tests, volumetric KMnO₄ redox titrations, and continuous 3D Molecular X-Ray reaction coordinate inspection.*
 
 </div>
+
+---
+
+## Live 3D Laboratory Showcase
+
+| Organic Functional-Group Bench | Qualitative Salt Analysis & Flame Lab |
+| :---: | :---: |
+| <img src="docs/screenshots/01-organic-workbench.png" alt="Organic Chemistry 3D Bench with Lit Bunsen Burner" width="100%" /> | <img src="docs/screenshots/02-salt-flame-lab.png" alt="Qualitative Salt Analysis Bench & Physical Chemistry HUD" width="100%" /> |
+| **Volumetric `KMnO₄` Redox Titration Rig** | **3D Molecular X-Ray Engine (`S_N2` Transition State `‡`)** |
+| <img src="docs/screenshots/03-titration-rig.png" alt="Volumetric KMnO4 Titration Rig & Concordant Record Log" width="100%" /> | <img src="docs/screenshots/04-molecular-xray.png" alt="3D Molecular X-Ray Planar sp2 Transition State with Orbitals" width="100%" /> |
 
 ---
 
@@ -43,7 +46,7 @@ src/
 │   └── audio.ts               # Zero-dependency procedural Web Audio lab foley (glass clinks, pouring, burner)
 ├── molecular/
 │   ├── molecularEngine.ts     # 1,453-line 3D atomic kinematics & reaction coordinate engine (SN2, SN1, Phenol +R)
-│   └── MolecularXRaySceneController.ts # WebGL orbitallobes, bond-order interpolation & angle-arc renderer
+│   └── MolecularXRaySceneController.ts # WebGL orbital lobes, bond-order interpolation & angle-arc renderer
 ├── tutor/ & report/
 │   ├── labContext.ts          # Serializes live glassware, thermal & molecular state into structured LLM context
 │   └── labReport.ts           # Temperature logs, salt observation capture & downloadable lab record export
