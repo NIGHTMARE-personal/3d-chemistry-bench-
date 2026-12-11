@@ -1,7 +1,10 @@
 {
-  "name": "react-example",
+  "name": "chembench-3d",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Interactive 3D virtual chemistry laboratory for Class 12 NCERT & MP Board practicals with pick-up-and-pour glassware physics and a first-principles Molecular X-Ray mechanism engine.",
+  "author": "NIGHTMARE (NIGHTMARE-PROJECTS)",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",

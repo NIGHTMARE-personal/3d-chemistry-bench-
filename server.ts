@@ -23,14 +23,14 @@ function getAiClient(): GoogleGenAI {
   const apiKey = process.env.GEMINI_API_KEY?.trim();
   if (!apiKey || apiKey === 'MY_GEMINI_API_KEY') {
     throw new ApiConfigError(
-      'Gemini API key is not configured. Open Settings > Secrets to attach your GEMINI_API_KEY.',
+      'Gemini API key is not configured. Add GEMINI_API_KEY to your .env file or runtime environment.',
     );
   }
   return new GoogleGenAI({
     apiKey,
     httpOptions: {
       headers: {
-        'User-Agent': 'aistudio-build',
+        'User-Agent': 'chembench-3d/1.0',
       },
     },
   });
@@ -84,7 +84,7 @@ function parseErrorPayload(err: unknown): { status: number; code: string; messag
       status: 429,
       code: 'RESOURCE_EXHAUSTED',
       message:
-        'Gemini API rate limit or quota reached (429). Wait a few seconds and retry, or select a billing-enabled API key in Settings > Secrets.',
+        'Gemini API rate limit or quota reached (429). Wait a few seconds and retry, or check billing quota on your GEMINI_API_KEY.',
     };
   }
 
@@ -97,7 +97,7 @@ function parseErrorPayload(err: unknown): { status: number; code: string; messag
       status: statusProp === 403 ? 403 : 400,
       code: 'API_KEY_INVALID',
       message:
-        'Gemini API key was rejected. Verify your GEMINI_API_KEY in the Settings > Secrets panel.',
+        'Gemini API key was rejected. Verify GEMINI_API_KEY in your .env or runtime environment configuration.',
     };
   }
 

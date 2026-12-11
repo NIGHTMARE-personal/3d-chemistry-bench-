@@ -1,6 +1,0 @@
-{
-  "name": "ChemBench 3D — NCERT Class 12 Virtual Chemistry Lab",
-  "description": "Interactive 3D virtual chemistry laboratory for Class 12 NCERT & MP Board students with tactile pick-up-and-pour glassware, Bunsen burner heating, and a first-principles Molecular X-Ray mechanism engine.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
